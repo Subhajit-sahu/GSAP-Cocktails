@@ -95,5 +95,4 @@ Make sure you have installed:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/gsap-cocktail-website.git
-cd gsap-cocktail-website
+git clone https://github.com/Subhajit-sahu/GSAP-Cocktails.git
